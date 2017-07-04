@@ -9,6 +9,8 @@ Things in scope for version 0.0.3
 - Andrews module that makes views safer for only staff to use
 
 
+- Need to make it so that you can only put the profiles 
+
 Things out of scope for version 0.0.3
 
 - Flexiform
