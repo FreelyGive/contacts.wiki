@@ -13,3 +13,8 @@ We cannot just place any block in the dashboard. We need to be able to make sure
 
 We will provide functionality to place blocks for Profiles and Views out of the box, and maybe more later.
 
+
+## Prototype Screenshot:
+
+![Prototype](https://i.imgur.com/Vf94m9G.png)
+
